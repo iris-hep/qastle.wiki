@@ -50,7 +50,7 @@ IfExp | Yes | **No** | **No**
 Import | No | No | No
 ImportFrom | No | No | No
 In | Yes | **No** | **No**
-Index | Yes | **No** | **No**
+Index | Yes | Yes | Yes
 Interactive | No? | No | No
 Invert | Yes | **No** | **No**
 Is | Yes | **No** | **No**
@@ -89,7 +89,7 @@ Starred | No | No | No
 Store | No | No | No
 Str | Yes | Yes | **Partial**
 Sub | Yes | Yes | Yes
-Subscript | Yes | **No** | **No**
+Subscript | Yes | Yes | Yes
 Suite | No? | No | No
 Try | No | No | No
 Tuple | Yes | Yes | Yes
