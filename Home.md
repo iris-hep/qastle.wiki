@@ -46,7 +46,7 @@ Global | No | No | No
 Gt | Yes | Yes | Yes
 GtE | Yes | Yes | Yes
 If | No | No | No
-IfExp | Yes | **No** | **No**
+IfExp | Yes | Yes | Yes
 Import | No | No | No
 ImportFrom | No | No | No
 In | Yes | **No** | **No**
