@@ -14,9 +14,9 @@ AugLoad | No | No | No
 AugStore | No | No | No
 Await | No | No | No
 BinOp | Yes | Yes | Yes
-BitAnd | Yes | **No** | **No**
-BitOr | Yes | **No** | **No**
-BitXor | Yes | **No** | **No**
+BitAnd | Yes | Yes | Yes
+BitOr | Yes | Yes | Yes
+BitXor | Yes | Yes | Yes
 BoolOp | Yes | Yes | Yes
 Break | No | No | No
 Bytes | No | No | No
@@ -36,7 +36,7 @@ ExceptHandler | No | No | No
 Expr | Yes | Yes | Yes
 Expression | No? | No | No
 ExtSlice | Yes | **No** | **No**
-FloorDiv | Yes | **No** | **No**
+FloorDiv | Yes | Yes | Yes
 For | No | No | No
 FormattedValue | No | No | No
 FunctionDef | No | No | No
@@ -52,11 +52,11 @@ ImportFrom | No | No | No
 In | Yes | **No** | **No**
 Index | Yes | Yes | Yes
 Interactive | No? | No | No
-Invert | Yes | **No** | **No**
+Invert | Yes | Yes | Yes
 Is | Yes | **No** | **No**
 IsNot | Yes | **No** | **No**
 JoinedStr | No | No | No
-LShift | Yes | **No** | **No**
+LShift | Yes | Yes | Yes
 Lambda | Yes | Yes | Yes
 List | Yes | Yes | Yes
 ListComp | No | No | No
@@ -64,7 +64,7 @@ Load | Yes | Yes | Yes
 Lt | Yes | Yes | Yes
 LtE | Yes | Yes | Yes
 MatMult | No | No | No
-Mod | Yes | **No** | **No**
+Mod | Yes | Yes | Yes
 Module | Yes | Yes | Yes
 Mult | Yes | Yes | Yes
 Name | Yes | Yes | Yes
@@ -78,8 +78,8 @@ Num | Yes | Yes | Yes
 Or | Yes | Yes | Yes
 Param | Yes | Yes | Yes
 Pass | Yes | **No** | **No**
-Pow | Yes | **No** | **No**
-RShift | Yes | **No** | **No**
+Pow | Yes | Yes | Yes
+RShift | Yes | Yes | Yes
 Raise | No | No | No
 Return | No | No | No
 Set | Yes | **No** | **No**
