@@ -27,7 +27,7 @@ Constant | Yes (except `bytes` and `None`) | Yes | Yes
 Continue | No | No | No
 Del | No | No | No
 Delete | No | No | No
-Dict | Yes | **No** | **No**
+Dict | Yes | Yes | Yes
 DictComp | No | No | No
 Div | Yes | Yes | Yes
 Ellipsis | No | No | No
