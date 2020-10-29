@@ -23,7 +23,7 @@ Bytes | No | No | No
 Call | Yes | Yes | **Partial**
 ClassDef | No | No | No
 Compare | Yes | Yes | Yes
-Constant | Yes (except `bytes` and `None`) | Yes | Yes
+Constant | Yes (except `bytes`) | Yes | Yes
 Continue | No | No | No
 Del | No | No | No
 Delete | No | No | No
