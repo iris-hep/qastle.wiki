@@ -53,8 +53,8 @@ In | Yes | **No** | **No**
 Index | Yes | Yes | Yes
 Interactive | No? | No | No
 Invert | Yes | Yes | Yes
-Is | Yes | **No** | **No**
-IsNot | Yes | **No** | **No**
+Is | No | No | No
+IsNot | No | No | No
 JoinedStr | No | No | No
 LShift | Yes | Yes | Yes
 Lambda | Yes | Yes | Yes
