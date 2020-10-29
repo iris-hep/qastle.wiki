@@ -68,7 +68,7 @@ Mod | Yes | Yes | Yes
 Module | Yes | Yes | Yes
 Mult | Yes | Yes | Yes
 Name | Yes | Yes | Yes
-NameConstant | Yes (except `None`) | Yes | Yes
+NameConstant | Yes | Yes | Yes
 NamedExpr | No? | No | No
 Nonlocal | No | No | No
 Not | Yes | Yes | Yes
