@@ -77,7 +77,7 @@ NotIn | No | **No** | **No**
 Num | Yes | Yes | Yes
 Or | Yes | Yes | Yes
 Param | Yes | Yes | Yes
-Pass | Yes | **No** | **No**
+Pass | No | No | No
 Pow | Yes | Yes | Yes
 RShift | Yes | Yes | Yes
 Raise | No | No | No
