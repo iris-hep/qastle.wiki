@@ -49,7 +49,7 @@ If | No | No | No
 IfExp | Yes | Yes | Yes
 Import | No | No | No
 ImportFrom | No | No | No
-In | Yes | **No** | **No**
+In | No | No | No
 Index | Yes | Yes | Yes
 Interactive | No? | No | No
 Invert | Yes | Yes | Yes
@@ -73,7 +73,7 @@ NamedExpr | No? | No | No
 Nonlocal | No | No | No
 Not | Yes | Yes | Yes
 NotEq | Yes | Yes | Yes
-NotIn | No | **No** | **No**
+NotIn | No | No | No
 Num | Yes | Yes | Yes
 Or | Yes | Yes | Yes
 Param | Yes | Yes | Yes
