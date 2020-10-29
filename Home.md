@@ -73,7 +73,7 @@ NamedExpr | No? | No | No
 Nonlocal | No | No | No
 Not | Yes | Yes | Yes
 NotEq | Yes | Yes | Yes
-NotIn | No | No | No
+NotIn | No | **No** | **No**
 Num | Yes | Yes | Yes
 Or | Yes | Yes | Yes
 Param | Yes | Yes | Yes
@@ -104,25 +104,4 @@ YieldFrom | No | No | No
 alias | No | No | No
 arg | Yes | Yes | Yes
 arguments | Yes | **Partial** | **Partial**
-copy_location
-dump
-excepthandler
-expr
-expr_context
-fix_missing_locations
-get_docstring
-get_source_segment
-increment_lineno
-iter_child_nodes
-iter_fields
-keyword
-literal_eval
-mod
-operator
-parse
-slice
-stmt
-type_ignore
-unaryop
-walk
-withitem
+withitem | No | No | No
